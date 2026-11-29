@@ -4,8 +4,8 @@
     "name": "browser",
     "isDynamicEntry": true
   },
-  "_jspdf.es.min-JlozEKYb.js": {
-    "file": "assets/jspdf.es.min-JlozEKYb.js",
+  "_jspdf.es.min-BkaZRFIa.js": {
+    "file": "assets/jspdf.es.min-BkaZRFIa.js",
     "name": "jspdf.es.min",
     "isDynamicEntry": true,
     "imports": [
@@ -18,37 +18,37 @@
     ]
   },
   "index.html": {
-    "file": "assets/index-RJPbaI6f.js",
+    "file": "assets/index-CSck9RwE.js",
     "name": "index",
     "src": "index.html",
     "isEntry": true,
     "dynamicImports": [
-      "_jspdf.es.min-JlozEKYb.js",
-      "_jspdf.es.min-JlozEKYb.js",
+      "_jspdf.es.min-BkaZRFIa.js",
+      "_jspdf.es.min-BkaZRFIa.js",
       "_browser-BXdiCFWD.js",
       "_browser-BXdiCFWD.js",
-      "_jspdf.es.min-JlozEKYb.js",
-      "_jspdf.es.min-JlozEKYb.js",
-      "_jspdf.es.min-JlozEKYb.js",
-      "_jspdf.es.min-JlozEKYb.js",
-      "_jspdf.es.min-JlozEKYb.js",
-      "_jspdf.es.min-JlozEKYb.js",
-      "_jspdf.es.min-JlozEKYb.js",
-      "_jspdf.es.min-JlozEKYb.js",
-      "_jspdf.es.min-JlozEKYb.js"
+      "_jspdf.es.min-BkaZRFIa.js",
+      "_jspdf.es.min-BkaZRFIa.js",
+      "_jspdf.es.min-BkaZRFIa.js",
+      "_jspdf.es.min-BkaZRFIa.js",
+      "_jspdf.es.min-BkaZRFIa.js",
+      "_jspdf.es.min-BkaZRFIa.js",
+      "_jspdf.es.min-BkaZRFIa.js",
+      "_jspdf.es.min-BkaZRFIa.js",
+      "_jspdf.es.min-BkaZRFIa.js"
     ],
     "css": [
-      "assets/index-4kRL_NYb.css"
+      "assets/index-BprPcb8n.css"
     ]
   },
   "node_modules/canvg/lib/index.es.js": {
-    "file": "assets/index.es-DHDHeTKN.js",
+    "file": "assets/index.es-DC_uYqTj.js",
     "name": "index.es",
     "src": "node_modules/canvg/lib/index.es.js",
     "isDynamicEntry": true,
     "imports": [
       "index.html",
-      "_jspdf.es.min-JlozEKYb.js"
+      "_jspdf.es.min-BkaZRFIa.js"
     ]
   },
   "node_modules/dompurify/dist/purify.es.mjs": {
