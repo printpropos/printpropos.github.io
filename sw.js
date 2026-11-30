@@ -1,5 +1,5 @@
 
-const CACHE_NAME = 'printpro-cache-v1795959789095';
+const CACHE_NAME = 'printpro-cache-v1796027938693';
 const ASSETS_TO_CACHE = [
   '/',
   '/index.html'
