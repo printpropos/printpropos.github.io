@@ -1,5 +1,9 @@
 
-const CACHE_NAME = 'printpro-cache-v1796027938693';
+<<<<<<< Updated upstream
+const CACHE_NAME = 'printpro-cache-v1796264976636';
+=======
+const CACHE_NAME = 'printpro-cache-v1793635634651';
+>>>>>>> Stashed changes
 const ASSETS_TO_CACHE = [
   '/',
   '/index.html'

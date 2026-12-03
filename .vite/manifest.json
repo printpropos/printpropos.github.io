@@ -4,8 +4,8 @@
     "name": "browser",
     "isDynamicEntry": true
   },
-  "_jspdf.es.min-BpQn--R1.js": {
-    "file": "assets/jspdf.es.min-BpQn--R1.js",
+  "_jspdf.es.min-CAywACye.js": {
+    "file": "assets/jspdf.es.min-CAywACye.js",
     "name": "jspdf.es.min",
     "isDynamicEntry": true,
     "imports": [
@@ -18,41 +18,41 @@
     ]
   },
   "index.html": {
-    "file": "assets/index-DWjcFX6X.js",
+    "file": "assets/index-Cj5q-nhe.js",
     "name": "index",
     "src": "index.html",
     "isEntry": true,
     "dynamicImports": [
-      "_jspdf.es.min-BpQn--R1.js",
-      "_jspdf.es.min-BpQn--R1.js",
+      "_jspdf.es.min-CAywACye.js",
+      "_jspdf.es.min-CAywACye.js",
       "_browser-BXdiCFWD.js",
       "_browser-BXdiCFWD.js",
-      "_jspdf.es.min-BpQn--R1.js",
-      "_jspdf.es.min-BpQn--R1.js",
-      "_jspdf.es.min-BpQn--R1.js",
-      "_jspdf.es.min-BpQn--R1.js",
-      "_jspdf.es.min-BpQn--R1.js",
-      "_jspdf.es.min-BpQn--R1.js",
-      "_jspdf.es.min-BpQn--R1.js",
-      "_jspdf.es.min-BpQn--R1.js",
-      "_jspdf.es.min-BpQn--R1.js"
+      "_jspdf.es.min-CAywACye.js",
+      "_jspdf.es.min-CAywACye.js",
+      "_jspdf.es.min-CAywACye.js",
+      "_jspdf.es.min-CAywACye.js",
+      "_jspdf.es.min-CAywACye.js",
+      "_jspdf.es.min-CAywACye.js",
+      "_jspdf.es.min-CAywACye.js",
+      "_jspdf.es.min-CAywACye.js",
+      "_jspdf.es.min-CAywACye.js"
     ],
     "css": [
       "assets/index-BprPcb8n.css"
     ]
   },
   "node_modules/canvg/lib/index.es.js": {
-    "file": "assets/index.es-C527X9t2.js",
+    "file": "assets/index.es-Q3f3ymdW.js",
     "name": "index.es",
     "src": "node_modules/canvg/lib/index.es.js",
     "isDynamicEntry": true,
     "imports": [
       "index.html",
-      "_jspdf.es.min-BpQn--R1.js"
+      "_jspdf.es.min-CAywACye.js"
     ]
   },
   "node_modules/dompurify/dist/purify.es.mjs": {
-    "file": "assets/purify.es-CAi2OJFm.js",
+    "file": "assets/purify.es-DDpmou9H.js",
     "name": "purify.es",
     "src": "node_modules/dompurify/dist/purify.es.mjs",
     "isDynamicEntry": true
