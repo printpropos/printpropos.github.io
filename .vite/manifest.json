@@ -1,6 +1,6 @@
 {
-  "_jspdf.es.min-BXek7ZFH.js": {
-    "file": "assets/jspdf.es.min-BXek7ZFH.js",
+  "_jspdf.es.min-Dyx5gS4D.js": {
+    "file": "assets/jspdf.es.min-Dyx5gS4D.js",
     "name": "jspdf.es.min",
     "isDynamicEntry": true,
     "imports": [
@@ -13,39 +13,40 @@
     ]
   },
   "index.html": {
-    "file": "assets/index-Dnyd2Gyp.js",
+    "file": "assets/index-BAwun8EX.js",
     "name": "index",
     "src": "index.html",
     "isEntry": true,
     "dynamicImports": [
-      "_jspdf.es.min-BXek7ZFH.js",
-      "_jspdf.es.min-BXek7ZFH.js",
-      "_jspdf.es.min-BXek7ZFH.js",
-      "_jspdf.es.min-BXek7ZFH.js",
-      "_jspdf.es.min-BXek7ZFH.js",
-      "_jspdf.es.min-BXek7ZFH.js",
-      "_jspdf.es.min-BXek7ZFH.js",
-      "_jspdf.es.min-BXek7ZFH.js",
-      "_jspdf.es.min-BXek7ZFH.js",
-      "_jspdf.es.min-BXek7ZFH.js",
-      "_jspdf.es.min-BXek7ZFH.js"
+      "node_modules/workbox-window/build/workbox-window.prod.es5.mjs",
+      "_jspdf.es.min-Dyx5gS4D.js",
+      "_jspdf.es.min-Dyx5gS4D.js",
+      "_jspdf.es.min-Dyx5gS4D.js",
+      "_jspdf.es.min-Dyx5gS4D.js",
+      "_jspdf.es.min-Dyx5gS4D.js",
+      "_jspdf.es.min-Dyx5gS4D.js",
+      "_jspdf.es.min-Dyx5gS4D.js",
+      "_jspdf.es.min-Dyx5gS4D.js",
+      "_jspdf.es.min-Dyx5gS4D.js",
+      "_jspdf.es.min-Dyx5gS4D.js",
+      "_jspdf.es.min-Dyx5gS4D.js"
     ],
     "css": [
-      "assets/index-BHQIEYVy.css"
+      "assets/index-CoVfwtv3.css"
     ]
   },
   "node_modules/canvg/lib/index.es.js": {
-    "file": "assets/index.es-D7ImUahx.js",
+    "file": "assets/index.es-BKKeaM-O.js",
     "name": "index.es",
     "src": "node_modules/canvg/lib/index.es.js",
     "isDynamicEntry": true,
     "imports": [
       "index.html",
-      "_jspdf.es.min-BXek7ZFH.js"
+      "_jspdf.es.min-Dyx5gS4D.js"
     ]
   },
   "node_modules/dompurify/dist/purify.es.mjs": {
-    "file": "assets/purify.es-CAi2OJFm.js",
+    "file": "assets/purify.es-C5sFdLyp.js",
     "name": "purify.es",
     "src": "node_modules/dompurify/dist/purify.es.mjs",
     "isDynamicEntry": true
@@ -54,6 +55,12 @@
     "file": "assets/html2canvas.esm-CBrSDip1.js",
     "name": "html2canvas.esm",
     "src": "node_modules/html2canvas/dist/html2canvas.esm.js",
+    "isDynamicEntry": true
+  },
+  "node_modules/workbox-window/build/workbox-window.prod.es5.mjs": {
+    "file": "assets/workbox-window.prod.es5-BqEJf4Xk.js",
+    "name": "workbox-window.prod.es5",
+    "src": "node_modules/workbox-window/build/workbox-window.prod.es5.mjs",
     "isDynamicEntry": true
   }
 }

@@ -3,7 +3,7 @@
 <html lang="id">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
   <title>PrintPro POS - POS Percetakan</title>
   <meta name="description" content="Aplikasi kasir percetakan yang dirancang khusus untuk alur kerja percetakan. Pantau produksi cetak otomatis, kelola stok kertas, pantau cabang, kirim otomatis via WhatsApp Gateway, dan raih profit maksimal.">
   <meta name="keywords" content="pos percetakan, aplikasi kasir, printpro pos, billing percetakan, software percetakan, aplikasi percetakan, cetak digital, kasir percetakan, whatsapp gateway">
@@ -24,13 +24,18 @@
   <meta name="twitter:description" content="Aplikasi kasir percetakan yang dirancang khusus untuk alur kerja percetakan. Pantau produksi, kelola stok, dan raih profit maksimal.">
   <meta name="twitter:image" content="/seo-banner.png">
 
-  <link rel="icon" type="image/png" href="/favicon.ico" />
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/svg+xml" href="/icon.svg" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
   <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
   <meta http-equiv="Pragma" content="no-cache" />
   <meta http-equiv="Expires" content="0" />
-  <link rel="manifest" href="/manifest.json">
   <link rel="alternate" type="application/rss+xml" title="PrintPro - Sistem Manajemen &amp; POS Percetakan Modern RSS Feed" href="/rss.xml" />
   <meta name="theme-color" content="#4f46e5">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="PrintPro">
   
   <!-- Safe event interception to prevent iframe Permissions Policy violations on unload event registration -->
   <script>
@@ -177,8 +182,8 @@
 			color:#cbd5e1;
 			}
   </style>
-  <script type="module" crossorigin src="/assets/index-Dnyd2Gyp.js"></script>
-  <link rel="stylesheet" crossorigin href="/assets/index-BHQIEYVy.css">
+  <script type="module" crossorigin src="/assets/index-BAwun8EX.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-CoVfwtv3.css">
 
     <!-- Google Tag Manager -->
     <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
@@ -196,7 +201,7 @@
       gtag('config', 'G-6PBHB1Y473', { send_page_view: true });
     </script>
     <!-- End Google Analytics -->
-</head>
+<link rel="manifest" href="/manifest.webmanifest"></head>
 <body class="bg-slate-50 text-slate-900 transition-colors duration-300">
 
     <!-- Google Tag Manager (noscript) -->
@@ -214,41 +219,5 @@
 				</p>
 			</div>
 		</div>
-  <script>
-    if ('serviceWorker' in navigator && navigator.serviceWorker) {
-      window.addEventListener('load', () => {
-        navigator.serviceWorker.register('/sw.js').then(reg => {
-          console.log('SW registered:', reg);
-          
-          // Check for manual updates when the page is loaded
-          reg.onupdatefound = () => {
-            const installingWorker = reg.installing;
-            if (installingWorker) {
-              installingWorker.onstatechange = () => {
-                if (installingWorker.state === 'installed') {
-                  if (navigator.serviceWorker && navigator.serviceWorker.controller) {
-                    console.log('New service worker content is available; please refresh.');
-                  }
-                }
-              };
-            }
-          };
-        }).catch(err => {
-          console.log('SW registration failed:', err);
-        });
-      });
-
-      // Handle controller change (reloads the page to let the new service worker take charge instantly)
-      let refreshing = false;
-      if (navigator.serviceWorker) {
-        navigator.serviceWorker.addEventListener('controllerchange', () => {
-          if (!refreshing) {
-            refreshing = true;
-            window.location.reload();
-          }
-        });
-      }
-    }
-  </script>
 </body>
 </html>
